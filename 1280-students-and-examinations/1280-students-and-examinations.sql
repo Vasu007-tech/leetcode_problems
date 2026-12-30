@@ -5,7 +5,7 @@ SELECT
     COUNT(e.subject_name) AS attended_exams
 FROM Students AS s
 CROSS JOIN Subjects AS sb
-LEFT JOIN Examinations AS e 
+ left JOIN Examinations AS e 
     ON sb.subject_name = e.subject_name 
     AND s.student_id = e.student_id
 GROUP BY 
